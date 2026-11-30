@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-30",
+  "label": "Senin 30 November 2026",
+  "stocks": [
+    {
+      "kode": "TPIA",
+      "nama": "Chandra Asri Pacific",
+      "tier": "T2",
+      "score": 6,
+      "harga": 1320,
+      "entry_lo": 1300,
+      "entry_hi": 1300,
+      "tp1": 1450,
+      "tp2": 1550,
+      "cl": 1250
+    },
+    {
+      "kode": "ANTM",
+      "nama": "Aneka Tambang",
+      "tier": "T2",
+      "score": 6,
+      "harga": 2740,
+      "entry_lo": 2650,
+      "entry_hi": 2750,
+      "tp1": 2950,
+      "tp2": 3200,
+      "cl": 2550
+    },
+    {
+      "kode": "TLKM",
+      "nama": "Telkom Indonesia",
+      "tier": "T2",
+      "score": 6,
+      "harga": 2100,
+      "entry_lo": 2050,
+      "entry_hi": 2100,
+      "tp1": 2250,
+      "tp2": 2450,
+      "cl": 1950
+    }
+  ]
+}
