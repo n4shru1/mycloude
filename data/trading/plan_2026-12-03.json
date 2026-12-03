@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-03",
+  "label": "Kamis 3 Desember 2026",
+  "stocks": [
+    {
+      "kode": "TPIA",
+      "nama": "Chandra Asri Pacific",
+      "tier": "T2",
+      "score": 6,
+      "harga": 1380,
+      "entry_lo": 1350,
+      "entry_hi": 1400,
+      "tp1": 1500,
+      "tp2": 1600,
+      "cl": 1300
+    },
+    {
+      "kode": "BUMI",
+      "nama": "Bumi Resources Tbk",
+      "tier": "T2",
+      "score": 6,
+      "harga": 147,
+      "entry_lo": 140,
+      "entry_hi": 150,
+      "tp1": 160,
+      "tp2": 170,
+      "cl": 140
+    },
+    {
+      "kode": "BIPI",
+      "nama": "Hindia Energi Tbk",
+      "tier": "T2",
+      "score": 6,
+      "harga": 88,
+      "entry_lo": 85,
+      "entry_hi": 90,
+      "tp1": 95,
+      "tp2": 105,
+      "cl": 80
+    }
+  ]
+}
