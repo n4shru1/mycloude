@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-07",
+  "label": "Senin 7 Desember 2026",
+  "stocks": [
+    {
+      "kode": "ASPR",
+      "nama": "Asia Pramulia Tbk",
+      "tier": "T2",
+      "score": 5,
+      "harga": 200,
+      "entry_lo": 200,
+      "entry_hi": 200,
+      "tp1": 225,
+      "tp2": 225,
+      "cl": 175
+    },
+    {
+      "kode": "ANTM",
+      "nama": "Aneka Tambang",
+      "tier": "T3",
+      "score": 4,
+      "harga": 2790,
+      "entry_lo": 2700,
+      "entry_hi": 2750,
+      "tp1": 3000,
+      "tp2": 3200,
+      "cl": 2550
+    },
+    {
+      "kode": "BUMI",
+      "nama": "Bumi Resources Tbk",
+      "tier": "T3",
+      "score": 4,
+      "harga": 143,
+      "entry_lo": 140,
+      "entry_hi": 140,
+      "tp1": 150,
+      "tp2": 160,
+      "cl": 130
+    }
+  ]
+}
