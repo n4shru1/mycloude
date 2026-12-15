@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-15",
+  "label": "Selasa 15 Desember 2026",
+  "stocks": [
+    {
+      "kode": "TLKM",
+      "nama": "Telkom Indonesia",
+      "tier": "T1",
+      "score": 8,
+      "harga": 2180,
+      "entry_lo": 2100,
+      "entry_hi": 2200,
+      "tp1": 2350,
+      "tp2": 2550,
+      "cl": 2050
+    },
+    {
+      "kode": "ASPR",
+      "nama": "Asia Pramulia Tbk",
+      "tier": "T2",
+      "score": 5,
+      "harga": 270,
+      "entry_lo": 250,
+      "entry_hi": 275,
+      "tp1": 300,
+      "tp2": 325,
+      "cl": 250
+    },
+    {
+      "kode": "CUAN",
+      "nama": "Petrindo Jaya Kreasi",
+      "tier": "T3",
+      "score": 3,
+      "harga": 312,
+      "entry_lo": 300,
+      "entry_hi": 300,
+      "tp1": 325,
+      "tp2": 350,
+      "cl": 275
+    }
+  ]
+}
