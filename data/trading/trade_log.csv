@@ -318,3 +318,6 @@ tanggal,kode,nama,tier,score,entry,tp1,tp2,cl,close,high,status,pnl_pct,max_pnl_
 2026-12-16,ASPR,Asia Pramulia Tbk,T2,5,250,300,325,250,284,286,TRAIL,13.6,14.4,2
 2026-12-16,CUAN,Petrindo Jaya Kreasi,T3,3,300,325,350,275,316,320,TRAIL,5.33,6.67,2
 2026-12-17,ASPR,Asia Pramulia Tbk,T2,5,275,300,325,250,264,264,HOLD,-4.0,-4.0,1
+2026-12-18,ASPR,Asia Pramulia Tbk,T2,6,250,275,300,250,246,246,LOSS,-1.6,-1.6,1
+2026-12-18,TLKM,Telkom Indonesia,T3,4,2050,2250,2400,1950,2200,2200,TRAIL,7.32,7.32,1
+2026-12-18,TPIA,Chandra Asri Pacific,T3,3,1150,1300,1350,1100,1255,1255,TRAIL,9.13,9.13,1
