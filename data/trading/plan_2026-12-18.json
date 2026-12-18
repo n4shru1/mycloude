@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-18",
+  "label": "Jumat 18 Desember 2026",
+  "stocks": [
+    {
+      "kode": "ASPR",
+      "nama": "Asia Pramulia Tbk",
+      "tier": "T2",
+      "score": 6,
+      "harga": 264,
+      "entry_lo": 250,
+      "entry_hi": 275,
+      "tp1": 275,
+      "tp2": 300,
+      "cl": 250
+    },
+    {
+      "kode": "TLKM",
+      "nama": "Telkom Indonesia",
+      "tier": "T3",
+      "score": 4,
+      "harga": 2110,
+      "entry_lo": 2050,
+      "entry_hi": 2100,
+      "tp1": 2250,
+      "tp2": 2400,
+      "cl": 1950
+    },
+    {
+      "kode": "TPIA",
+      "nama": "Chandra Asri Pacific",
+      "tier": "T3",
+      "score": 3,
+      "harga": 1200,
+      "entry_lo": 1150,
+      "entry_hi": 1200,
+      "tp1": 1300,
+      "tp2": 1350,
+      "cl": 1100
+    }
+  ]
+}
