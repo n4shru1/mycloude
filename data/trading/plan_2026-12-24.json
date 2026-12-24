@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-24",
+  "label": "Kamis 24 Desember 2026",
+  "stocks": [
+    {
+      "kode": "TPIA",
+      "nama": "Chandra Asri Pacific",
+      "tier": "T1",
+      "score": 7,
+      "harga": 1300,
+      "entry_lo": 1250,
+      "entry_hi": 1300,
+      "tp1": 1400,
+      "tp2": 1500,
+      "cl": 1200
+    },
+    {
+      "kode": "CUAN",
+      "nama": "Petrindo Jaya Kreasi",
+      "tier": "T1",
+      "score": 7,
+      "harga": 338,
+      "entry_lo": 325,
+      "entry_hi": 350,
+      "tp1": 375,
+      "tp2": 400,
+      "cl": 325
+    },
+    {
+      "kode": "ASPR",
+      "nama": "Asia Pramulia Tbk",
+      "tier": "T2",
+      "score": 5,
+      "harga": 242,
+      "entry_lo": 225,
+      "entry_hi": 250,
+      "tp1": 250,
+      "tp2": 275,
+      "cl": 225
+    }
+  ]
+}
