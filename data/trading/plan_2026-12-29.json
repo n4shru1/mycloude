@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-29",
+  "label": "Selasa 29 Desember 2026",
+  "stocks": [
+    {
+      "kode": "TLKM",
+      "nama": "Telkom Indonesia",
+      "tier": "T3",
+      "score": 4,
+      "harga": 2130,
+      "entry_lo": 2050,
+      "entry_hi": 2100,
+      "tp1": 2300,
+      "tp2": 2450,
+      "cl": 1950
+    },
+    {
+      "kode": "ADMR",
+      "nama": "Alamtri Minerals",
+      "tier": "T3",
+      "score": 3,
+      "harga": 960,
+      "entry_lo": 900,
+      "entry_hi": 950,
+      "tp1": 1050,
+      "tp2": 1100,
+      "cl": 900
+    },
+    {
+      "kode": "ASPR",
+      "nama": "Asia Pramulia Tbk",
+      "tier": "T3",
+      "score": 3,
+      "harga": 212,
+      "entry_lo": 200,
+      "entry_hi": 200,
+      "tp1": 225,
+      "tp2": 250,
+      "cl": 200
+    }
+  ]
+}
