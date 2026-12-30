@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-30",
+  "label": "Rabu 30 Desember 2026",
+  "stocks": [
+    {
+      "kode": "TLKM",
+      "nama": "Telkom Indonesia",
+      "tier": "T3",
+      "score": 4,
+      "harga": 2170,
+      "entry_lo": 2100,
+      "entry_hi": 2150,
+      "tp1": 2300,
+      "tp2": 2450,
+      "cl": 2000
+    }
+  ]
+}
