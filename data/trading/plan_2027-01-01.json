@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "label": "Jumat 1 Januari 2027",
+  "stocks": [
+    {
+      "kode": "TPIA",
+      "nama": "Chandra Asri Pacific",
+      "tier": "T1",
+      "score": 8,
+      "harga": 1355,
+      "entry_lo": 1300,
+      "entry_hi": 1350,
+      "tp1": 1450,
+      "tp2": 1550,
+      "cl": 1250
+    },
+    {
+      "kode": "TLKM",
+      "nama": "Telkom Indonesia",
+      "tier": "T3",
+      "score": 4,
+      "harga": 2170,
+      "entry_lo": 2100,
+      "entry_hi": 2150,
+      "tp1": 2300,
+      "tp2": 2450,
+      "cl": 2000
+    }
+  ]
+}
